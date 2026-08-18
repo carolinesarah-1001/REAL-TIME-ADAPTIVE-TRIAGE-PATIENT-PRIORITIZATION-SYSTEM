@@ -112,10 +112,10 @@ This project is intended for academic and educational purposes. The priority for
 
 Author
 
-Student Name: [Enter Name]
-Register Number: [Enter Register Number]
-Department: [Enter Department]
-Institution: [Enter Institution]
+Student Name: CAROLINE SARAH I
+Register Number: 21052526012
+Department: INFORMATION TECHNOLOGY
+Institution: DMI College of Engineering
 Academic Year: 2026
 
 License
